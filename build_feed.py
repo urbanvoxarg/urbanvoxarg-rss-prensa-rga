@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 import requests
 
 BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-BASE_SITE_URL = "https://urbanvoxarg.github.io/rss-prensa-rga"
+BASE_SITE_URL = "https://urbanvoxarg.github.io/urbanvoxarg-rss-prensa-rga"
 DOCS_DIR = "docs"
 IMG_DIR = os.path.join(DOCS_DIR, "img")
 FEED_PATH = os.path.join(DOCS_DIR, "feed.xml")
